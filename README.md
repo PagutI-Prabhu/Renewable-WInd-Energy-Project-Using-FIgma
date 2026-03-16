@@ -1,4 +1,4 @@
-# Renewable-WInd-Energy-Project-Using-FIgma
+# Renewable-WInd-Energy-Project-Using-Figma
 
 # Dashboard UI Design (Figma)
 
